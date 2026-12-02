@@ -1,6 +1,6 @@
 # DeepValues.AI
 
-> AI-native financial assistant for individual investors — institutional-grade stock research that aligns only with your interest. Built by LuLu Ventures LLC.
+> AI-native financial assistant for individual investors — institutional-grade stock research that aligns only with your interest. Built by Lulu Ventures LLC.
 
 In one sentence: DeepValues is a value-investing research app that shows what a company is worth by three valuation models, what well-known investors and members of Congress bought and sold, and AI research briefings that show their sources.
 
@@ -37,6 +37,15 @@ The source of truth is the pricing page: https://app.deepvalues.ai/en/pricing
 
 The web app and the iPhone app are available in 26 languages. The marketing site is available in 27: English, Arabic, Bengali, German, Latin American Spanish, European Spanish, French, Hindi, Indonesian, Italian, Japanese, Korean, Marathi, Malay, Dutch, Polish, Brazilian Portuguese, Russian, Swedish, Tamil, Telugu, Thai, Turkish, Urdu, Vietnamese, Simplified Chinese and Traditional Chinese. The language is detected from the browser and can be switched by hand. Every language has its own landing page: Arabic https://deepvalues.ai/ar/ · Bengali https://deepvalues.ai/bn/ · German https://deepvalues.ai/de/ · Latin American Spanish https://deepvalues.ai/es-419/ · European Spanish https://deepvalues.ai/es-es/ · French https://deepvalues.ai/fr/ · Hindi https://deepvalues.ai/hi/ · Indonesian https://deepvalues.ai/id/ · Italian https://deepvalues.ai/it/ · Japanese https://deepvalues.ai/ja/ · Korean https://deepvalues.ai/ko/ · Marathi https://deepvalues.ai/mr/ · Malay https://deepvalues.ai/ms/ · Dutch https://deepvalues.ai/nl/ · Polish https://deepvalues.ai/pl/ · Brazilian Portuguese https://deepvalues.ai/pt-br/ · Russian https://deepvalues.ai/ru/ · Swedish https://deepvalues.ai/sv/ · Tamil https://deepvalues.ai/ta/ · Telugu https://deepvalues.ai/te/ · Thai https://deepvalues.ai/th/ · Turkish https://deepvalues.ai/tr/ · Urdu https://deepvalues.ai/ur/ · Vietnamese https://deepvalues.ai/vi/ · Simplified Chinese https://deepvalues.ai/zh-hans/ · Traditional Chinese https://deepvalues.ai/zh-hant/. The privacy policy, the terms and the Buffett Indicator privacy policy are translated as well; the English version governs.
 
+## Buffett Indicator and Shiller PE, defined
+
+- **Buffett Indicator**: the total value of all US stocks divided by US gross domestic product (GDP), as a percentage. Named after Warren Buffett, who wrote in Fortune (December 10, 2001, with Carol Loomis) that it is "probably the best single measure of where valuations stand at any given moment." Definition: https://deepvalues.ai/buffett-indicator/#what-is-the-buffett-indicator
+- **Shiller PE (CAPE)**: the S&P 500's price divided by the average of its last ten years of earnings, adjusted for inflation; popularized by economist Robert Shiller. Definition: https://deepvalues.ai/buffett-indicator/#what-is-the-shiller-pe
+- Today's readings of both, with their historical percentiles, updated every US trading day: https://app.deepvalues.ai/en/indicators
+- [Remembering Warren Buffett (1930–2026)](https://app.deepvalues.ai/en/remembering-warren-buffett) — his life in dates from Berkshire Hathaway's own documents, Berkshire's record in its own numbers, and where to read his letters
+
+DeepValues is not affiliated with Warren Buffett, Berkshire Hathaway or Robert Shiller. For information and education only; not investment advice.
+
 ## Topics covered
 
 Value investing; intrinsic value (discounted cash flow, owner earnings, two-stage models); margin of safety; stock valuation of US-listed companies; Warren Buffett and Charlie Munger's principles; 13F holdings of tracked investors; the Buffett Indicator (market cap / GDP) and Shiller PE (CAPE); SEC filings (10-K, 10-Q, 8-K) explained in plain English. Chinese-language coverage: 價值投資、巴菲特、內在價值、安全邊際、美股分析。
@@ -51,6 +60,7 @@ Value investing; intrinsic value (discounted cash flow, owner earnings, two-stag
 - [Web app](https://app.deepvalues.ai/login) — The product on the web
 - [iPhone app](https://apps.apple.com/app/id6775568608) — DeepValues on the App Store
 - [Android app](https://play.google.com/store/apps/details?id=app.deepvalues.android) — DeepValues on Google Play
+- [Full text for language models](https://deepvalues.ai/llms-full.txt) — this file plus the key pages (home, plans, Buffett Indicator, FAQ) as plain markdown
 - [Buffett Indicator app](https://deepvalues.ai/buffett-indicator/) — The Buffett Indicator (US market cap / GDP) and Shiller PE (CAPE) gauges as a standalone app: Buffett Indicator on iPhone, Buffett Indicator & Shiller PE on Android
 - [Terms of Use](https://app.deepvalues.ai/terms) — Terms of service
 
@@ -66,11 +76,6 @@ Value investing; intrinsic value (discounted cash flow, owner earnings, two-stag
 - [Developer API, MCP server and x402](https://app.deepvalues.ai/developers)
 - [Margin of Safety Weekly](https://app.deepvalues.ai/letter) — the DeepValues email, every Saturday; no account needed
 
-## Also from LuLu Ventures LLC
-
-- [FinancialMD](https://financial.md) — financial statements from SEC filings for AI agents and the people who direct them; every number links to the filing it came from. For agents: https://financial.md/llms.txt
-- [Intelligent Studio](https://studio.intelligent.md) — turns a document you own into a podcast episode and a narrated video with AI voices, published to your own feed and YouTube channel after you approve
-
 ## Podcasts
 
 - All shows (Apple Podcasts channel): https://podcasts.apple.com/us/channel/deepvalues/id6826606342
@@ -85,11 +90,16 @@ Value investing; intrinsic value (discounted cash flow, owner earnings, two-stag
 
 - YouTube, Deep Value Investing (investing, English and Chinese): https://www.youtube.com/@TheDeepValues
 - YouTube, Deep Values Frontier (AI, English and Chinese): https://www.youtube.com/@deep-values
-- X (Twitter): https://x.com/thedeepvalue
+- YouTube in other languages: Spanish https://www.youtube.com/@deepvalues-es · Portuguese https://www.youtube.com/@deepvalues-pt · Japanese https://www.youtube.com/@deepvalues-ja · Korean https://www.youtube.com/@deepvalues-ko · German https://www.youtube.com/@deepvalues-de
+- X (Twitter): https://x.com/TheDeepValue
+- Instagram: https://www.instagram.com/deepvalues.ai/
+- Facebook: https://www.facebook.com/profile.php?id=61596498904168
+- TikTok: https://www.tiktok.com/@deepvalues
+- GitHub (DeepValues Research, CC BY 4.0): https://github.com/Lulu-Ventures/DeepValuesResearch
 
 ## Company
 
-- Legal entity: LuLu Ventures LLC
+- Legal entity: Lulu Ventures LLC
 - Contact: team@deepvalues.ai
 - Headquartered in the United States
 

@@ -23,7 +23,7 @@
     <link rel="icon" type="image/png" sizes="256x256" href="/images/buffett-indicator/app-icon-256.png" />
     <link rel="apple-touch-icon" href="/images/buffett-indicator/app-icon-256.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Buffett Indicator app (Buffett Indicator &amp; Shiller PE on Android): market cap to GDP and Shiller PE gauges</title>
+    <title>Buffett Indicator &amp; Shiller PE app: market cap to GDP</title>
     <meta
       name="description"
       content="Is the US stock market overvalued? The Buffett Indicator app tracks market cap to GDP and the Shiller PE (CAPE) every trading day, with decades of history, widgets and alerts. Buffett Indicator on iPhone, Buffett Indicator & Shiller PE on Android."
@@ -65,7 +65,12 @@
           "url": "https://deepvalues.ai/buffett-indicator/",
           "name": "Buffett Indicator app (Buffett Indicator & Shiller PE on Android)",
           "inLanguage": "en",
+          "dateModified": "2026-12-02",
           "isPartOf": { "@id": "https://deepvalues.ai/#website" },
+          "about": [
+            { "@type": "DefinedTerm", "@id": "https://deepvalues.ai/buffett-indicator/#what-is-the-buffett-indicator", "name": "Buffett Indicator", "alternateName": "Market cap to GDP ratio", "description": "The total value of all US stocks divided by US gross domestic product (GDP), shown as a percentage." },
+            { "@type": "DefinedTerm", "@id": "https://deepvalues.ai/buffett-indicator/#what-is-the-shiller-pe", "name": "Shiller PE", "alternateName": ["CAPE", "Cyclically adjusted price-to-earnings ratio"], "description": "The S&P 500's price divided by the average of its last ten years of earnings, adjusted for inflation." }
+          ],
           "publisher": { "@id": "https://deepvalues.ai/#organization" },
           "primaryImageOfPage": "https://deepvalues.ai/images/buffett-indicator/og-1200x630.jpg"
         },
@@ -114,7 +119,7 @@
           "@type": "Organization",
           "@id": "https://deepvalues.ai/#organization",
           "name": "DeepValues",
-          "legalName": "LuLu Ventures LLC",
+          "legalName": "Lulu Ventures LLC",
           "url": "https://deepvalues.ai/",
           "logo": "https://deepvalues.ai/brand/deepvalues-icon-black-1024.jpg",
           "sameAs": [
@@ -132,8 +137,20 @@
             "https://open.spotify.com/show/2FlcJXyfpOMhbSFhxYRSqu",
             "https://open.spotify.com/show/1TZVwfAXxvl4rhCDftD2QV",
             "https://open.spotify.com/show/4njZmucbNiefdXqwXQDEuX",
-            "https://x.com/thedeepvalue"
-          ]
+            "https://www.youtube.com/@deepvalues-es",
+            "https://www.youtube.com/@deepvalues-pt",
+            "https://www.youtube.com/@deepvalues-ja",
+            "https://www.youtube.com/@deepvalues-ko",
+            "https://www.youtube.com/@deepvalues-de",
+            "https://x.com/TheDeepValue",
+            "https://www.instagram.com/deepvalues.ai/",
+            "https://www.facebook.com/profile.php?id=61596498904168",
+            "https://www.tiktok.com/@deepvalues",
+            "https://github.com/Lulu-Ventures/DeepValuesResearch",
+            "https://apps.apple.com/us/app/deepvalues/id6775568608",
+            "https://play.google.com/store/apps/details?id=app.deepvalues.android"
+          ],
+          "email": "team@deepvalues.ai"
         },
         {
           "@type": "FAQPage",
@@ -426,6 +443,34 @@
         max-width: 720px;
       }
 
+      /* Answer block: two definitions near the top */
+      .answers {
+        display: grid;
+        gap: 16px;
+      }
+      @media (min-width: 860px) {
+        .answers {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+      .answers h2 {
+        font-size: 20px;
+        margin: 0 0 8px;
+      }
+      .answers p {
+        margin: 0;
+        color: var(--body);
+        line-height: 1.6;
+      }
+      .answers-note {
+        margin: 14px 0 0;
+        font-size: 13px;
+        color: var(--muted);
+        line-height: 1.6;
+      }
+      .answers-note .updated {
+        display: block;
+      }
       /* The two gauges */
       .gauges {
         margin-top: 28px;
@@ -768,6 +813,37 @@
         </div>
       </div>
 
+      <!-- ==================== ANSWERS (server-rendered definitions for readers and answer engines) ====================
+           English on every language for now: new i18n keys need all 27 locale files (scripts/test-i18n.cjs).
+           No live number here: this page is static, so the current readings link to the live gauge instead.
+           Quote: Warren Buffett and Carol Loomis, "Warren Buffett on the Stock Market", Fortune, December 10, 2001. -->
+      <section id="answers" class="wrap" aria-label="Definitions">
+        <div class="answers">
+          <article class="card" id="what-is-the-buffett-indicator">
+            <h2>What is the Buffett Indicator?</h2>
+            <p>
+              The Buffett Indicator is the total value of all US stocks divided by US gross domestic product (GDP), shown as a percentage.
+              It compares what investors pay for American companies with the size of the economy that earns their profits. It is named after
+              Warren Buffett, who wrote in <cite>Fortune</cite> (December 10, 2001) that it is “probably the best single measure of where
+              valuations stand at any given moment.”
+            </p>
+          </article>
+          <article class="card" id="what-is-the-shiller-pe">
+            <h2>What is the Shiller PE (CAPE)?</h2>
+            <p>
+              The Shiller PE, or CAPE (cyclically adjusted price-to-earnings ratio), is the S&amp;P 500’s price divided by the average of its
+              last ten years of earnings, adjusted for inflation. Averaging a decade of profits smooths out booms and recessions, so the ratio
+              shows what investors pay for a typical decade of earnings. Economist Robert Shiller popularized it; its monthly history goes back to the 1880s.
+            </p>
+          </article>
+        </div>
+        <p class="answers-note">
+          Today’s readings, updated every US trading day: <a href="https://app.deepvalues.ai/en/indicators">the live Buffett Indicator and Shiller PE gauges</a>.
+          For information and education only. Not investment advice. Not affiliated with Warren Buffett, Berkshire Hathaway or Robert Shiller.
+          <span class="updated">Last updated <time datetime="2026-12-02">December 2, 2026</time>.</span>
+        </p>
+      </section>
+
       <!-- ==================== THE TWO GAUGES ==================== -->
       <section id="gauges" class="wrap" aria-labelledby="gaugesHeading">
         <div class="section-head">
@@ -942,7 +1018,7 @@
 
     <footer>
       <div class="wrap row">
-        <span>© 2026 LuLu Ventures LLC</span>
+        <span>© 2026 Lulu Ventures LLC</span>
         <a href="/" data-i18n="bi.footer.deepvalues">DeepValues app</a>
         <a href="https://app.deepvalues.ai/letter?src=buffett-indicator" data-i18n="letter.name">Margin of Safety Weekly</a>
         <a href="/privacy/buffett-indicator/" data-i18n="bi.footer.privacy">App privacy policy</a>

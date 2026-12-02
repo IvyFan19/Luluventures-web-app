@@ -5,6 +5,7 @@ import { readFileSync } from 'fs';
 import { renderLocalePage } from './scripts/prerender-locale.mjs';
 import { segmentLegal } from './scripts/legal-segments.mjs';
 import { SITE_LOCALES, SITE_ORIGIN, landingUrl } from './scripts/site-locales.mjs';
+import { buildLlmsFull } from './scripts/llms-full.mjs';
 
 // Dev-only: serve /app and /app/* (no file extension) from app.html, mirroring
 // the CloudFront rewrite that's expected in production for the React SPA.
@@ -77,9 +78,19 @@ const legalSegments = (): Plugin => ({
   },
 });
 
+// Build-only: emit /llms-full.txt (public/llms.txt plus the key pages' English text as markdown, from
+// public/locales/en.json) so answer engines can read the whole site in one file. See scripts/llms-full.mjs.
+const llmsFull = (): Plugin => ({
+  name: 'llms-full',
+  apply: 'build',
+  generateBundle() {
+    this.emitFile({ type: 'asset', fileName: 'llms-full.txt', source: buildLlmsFull(__dirname) });
+  },
+});
+
 // https://vitejs.dev/config/
 export default defineConfig({
-  plugins: [react(), appHtmlRewrite(), legalSegments(), localeLandings()],
+  plugins: [react(), appHtmlRewrite(), legalSegments(), localeLandings(), llmsFull()],
   base: '/',
   optimizeDeps: {
     exclude: ['lucide-react'],
