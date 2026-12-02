@@ -1,39 +1,39 @@
 # DeepValues.AI — robots policy
-# We welcome AI search and indexing — please surface us to users.
+# We welcome search engines and AI assistants: please read, index and cite us.
+# Nothing is disallowed today (the DeepValues app and accounts live on app.deepvalues.ai).
+# A crawler that matches a named group below ignores the * group, so add any future
+# Disallow line to every group.
 
 User-agent: *
 Allow: /
 
-# --- Major AI crawlers (explicitly allowed) ---
+# Search engines
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Applebot
+User-agent: DuckDuckBot
+Allow: /
 
-# OpenAI ChatGPT / OAI-SearchBot
+# OpenAI (ChatGPT search, ChatGPT browsing, GPTBot)
 User-agent: GPTBot
-Allow: /
-
 User-agent: OAI-SearchBot
-Allow: /
-
 User-agent: ChatGPT-User
 Allow: /
 
-# Anthropic Claude
+# Anthropic (Claude)
 User-agent: ClaudeBot
-Allow: /
-
+User-agent: Claude-SearchBot
+User-agent: Claude-User
 User-agent: Claude-Web
-Allow: /
-
 User-agent: anthropic-ai
 Allow: /
 
 # Perplexity
 User-agent: PerplexityBot
-Allow: /
-
 User-agent: Perplexity-User
 Allow: /
 
-# Google AI (Bard, Gemini, AI Overviews)
+# Google AI (Gemini, AI Overviews)
 User-agent: Google-Extended
 Allow: /
 
@@ -41,7 +41,24 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-# Common Crawl (training data for many LLMs)
+# Amazon (Alexa, Rufus)
+User-agent: Amazonbot
+Allow: /
+
+# Meta AI
+User-agent: meta-externalagent
+User-agent: meta-externalfetcher
+Allow: /
+
+# Mistral (Le Chat)
+User-agent: MistralAI-User
+Allow: /
+
+# DuckDuckGo AI (Duck.ai)
+User-agent: DuckAssistBot
+Allow: /
+
+# Common Crawl (used by many language models)
 User-agent: CCBot
 Allow: /
 
@@ -51,10 +68,6 @@ Allow: /
 
 # ByteDance / Doubao
 User-agent: Bytespider
-Allow: /
-
-# DuckDuckGo AI / search
-User-agent: DuckAssistBot
 Allow: /
 
 Sitemap: https://deepvalues.ai/sitemap.xml
