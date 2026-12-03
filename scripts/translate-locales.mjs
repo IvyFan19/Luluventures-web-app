@@ -39,12 +39,13 @@ const LANGUAGE_NOTES = {
   tr: 'Turkish.', ru: 'Russian.', nl: 'Dutch.', pl: 'Polish.', sv: 'Swedish.', id: 'Indonesian.',
 };
 
-const RULES = `You translate the website copy of DeepValues, an investing research app for serious retail investors.
+const RULES = `You translate the website copy of DeepValues, an investing research app for intelligent investors.
 Rules:
 - Input is a JSON object of key -> English string. Return a JSON object with exactly the same keys, each value translated. No other keys, no commentary.
 - Keep every HTML tag, attribute, URL, email address and HTML entity exactly; translate only the visible text between tags. Keep \\n line breaks.
 - Keep these names in English exactly: DeepValues, DeepValues.AI, Deep Values, Deep Value, Buffett Indicator, Buffett Indicator & Shiller PE, Shiller PE, CAPE, Plus, Lifetime Plus, Buffett Lens, financial.md, FinancialMD, Smart Money, Margin of Safety Weekly, LuLu Ventures LLC, App Store, Google Play, Apple, Google, iPhone, Android, MCP, API, SEC, 13F, 10-K, 10-Q, 8-K, ETF, P/E, ROE, ROIC, DCF, VIX, AAII, GDPR, CCPA, x402, and every company, person, fund and product name.
 - Keep every number, price and currency amount (e.g. $9.99, $79.99, $59.99, 0.75, 93, 13F) with the same digits; write digits as Western Arabic numerals 0-9. Use the target language's own decimal separator and currency placement (e.g. 0,75 and 9,99 $ where a decimal comma is standard).
+- Our audience is "intelligent investors" (in the sense of Benjamin Graham's The Intelligent Investor): Simplified Chinese 聪明的投资人, Traditional Chinese 聰明的投資人; in other languages say "intelligent investor" naturally, echoing Graham's book where the local title uses that wording.
 - Use the standard local investing terms: intrinsic value, margin of safety, owner earnings, free cash flow, value investing, watchlist, briefing (a research report).
 - Tone: plain, friendly, investor-literate. Match the English length; short UI labels (buttons, menu items, eyebrows) must stay short.
 - Never call the app a "free app". Never add promotional words such as "sale" or "limited time".

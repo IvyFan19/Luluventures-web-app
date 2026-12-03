@@ -107,7 +107,7 @@ function SceneTeam() {
         <p className={`leading-relaxed ${isDark ? 'text-white/50' : 'text-gray-600'}`}>
           Xinwei is the founder and creator of DeepValues.AI. With expertise in AI/ML, full-stack
           engineering, and a deep passion for value investing, she is building a platform that
-          brings institutional-grade business research to serious retail investors. Her broader mission
+          brings institutional-grade business research to intelligent investors. Her broader mission
           is to democratize objective financial research and build a personal financial assistant
           that works only in the interest of intelligent investors.
         </p>

@@ -1,16 +1,16 @@
 # DeepValues.AI
 
-> AI-native financial assistant for serious retail investors — institutional-grade stock research that aligns only with your interest. Built by Lulu Ventures LLC.
+> AI-native financial assistant for intelligent investors — institutional-grade stock research that aligns only with your interest. Built by Lulu Ventures LLC.
 
 In one sentence: DeepValues is a value-investing research app that shows what a company is worth by three valuation models, what well-known investors and members of Congress bought and sold, and AI research briefings that show their sources.
 
-- Who it is for: serious retail investors who do their own fundamental research on US-listed companies.
+- Who it is for: intelligent investors who do their own fundamental research on US-listed companies.
 - What it costs: the Basic plan is $0 with no card; Plus is $9.99 a month or $79.99 a year, with a 7-day trial for first-time subscribers.
 - Where to get it: on the web at https://app.deepvalues.ai, on iPhone (https://apps.apple.com/us/app/deepvalues/id6775568608) and on Android (https://play.google.com/store/apps/details?id=app.deepvalues.android).
 
-DeepValues.AI brings the kind of deep, multi-analyst stock research traditionally locked behind expensive Wall Street terminals to serious retail investors. The product runs an AI research pipeline that reads every SEC filing, earnings transcript, and 13F holding for a company, then produces a structured briefing covering business moat, intrinsic value, financials, smart-money positioning, and recent filings.
+DeepValues.AI brings the kind of deep, multi-analyst stock research traditionally locked behind expensive Wall Street terminals to intelligent investors. The product runs an AI research pipeline that reads every SEC filing, earnings transcript, and 13F holding for a company, then produces a structured briefing covering business moat, intrinsic value, financials, smart-money positioning, and recent filings.
 
-The brand premise: Wall Street works for Wall Street, not for you. DeepValues.AI is explicitly aligned with serious retail investors — no advertiser kickbacks, no promoted stocks, no affiliate links inside research, no conflicts of interest. The credits you spend are the actual cost of running the multi-analyst AI pipeline on your behalf, because that's the only way the product makes money.
+The brand premise: Wall Street works for Wall Street, not for you. DeepValues.AI is explicitly aligned with intelligent investors — no advertiser kickbacks, no promoted stocks, no affiliate links inside research, no conflicts of interest. The credits you spend are the actual cost of running the multi-analyst AI pipeline on your behalf, because that's the only way the product makes money.
 
 ## Core Features
 
