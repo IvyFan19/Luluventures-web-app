@@ -112,7 +112,7 @@ const translations = {
   'team.h1a': { en: 'Built by ', zh: '由投资者打造，' },
   'team.h1b': { en: 'investors, for investors.', zh: '为投资者服务。' },
   'team.role': { en: 'Founder & Creator', zh: '创始人 & 创作者' },
-  "team.bio": { en: "Xinwei is the founder and creator of DeepValues.AI. With expertise in AI/ML, full-stack engineering, and a deep passion for value investing, she is building a platform that brings institutional-grade business research to individual investors. Her broader mission is to democratize objective financial research and build a personal financial assistant that works only in the interest of intelligent investors.", zh: 'Xinwei 是 DeepValues.AI 的创始人和创造者。凭借在 AI/ML、全栈工程方面的专业能力，以及对价值投资的深厚热情，她正在打造一个将机构级商业研究带给个人投资者的平台。她更大的使命，是让客观的金融研究大众化，并打造一个只为智慧投资者利益服务的个人金融助手。' },
+  "team.bio": { en: "Xinwei is the founder and creator of DeepValues.AI. With expertise in AI/ML, full-stack engineering, and a deep passion for value investing, she is building a platform that brings institutional-grade business research to serious retail investors. Her broader mission is to democratize objective financial research and build a personal financial assistant that works only in the interest of intelligent investors.", zh: 'Xinwei 是 DeepValues.AI 的创始人和创造者。凭借在 AI/ML、全栈工程方面的专业能力，以及对价值投资的深厚热情，她正在打造一个将机构级商业研究带给严肃的投资人的平台。她更大的使命，是让客观的金融研究大众化，并打造一个只为智慧投资者利益服务的个人金融助手。' },
 
   // Scene: CTA
   'cta.headline': { en: 'Built for Modern Intelligent Investors', zh: '为新一代聪明的投资者而生' },

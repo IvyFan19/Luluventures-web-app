@@ -39,7 +39,7 @@ const LANGUAGE_NOTES = {
   tr: 'Turkish.', ru: 'Russian.', nl: 'Dutch.', pl: 'Polish.', sv: 'Swedish.', id: 'Indonesian.',
 };
 
-const RULES = `You translate the website copy of DeepValues, an investing research app for individual investors.
+const RULES = `You translate the website copy of DeepValues, an investing research app for serious retail investors.
 Rules:
 - Input is a JSON object of key -> English string. Return a JSON object with exactly the same keys, each value translated. No other keys, no commentary.
 - Keep every HTML tag, attribute, URL, email address and HTML entity exactly; translate only the visible text between tags. Keep \\n line breaks.
