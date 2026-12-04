@@ -1,4 +1,4 @@
-import { Youtube, Podcast, Globe } from 'lucide-react';
+import { Podcast, Globe } from 'lucide-react';
 import { getText, type Lang } from '../i18n';
 
 function SpotifyIcon({ size = 18 }: { size?: number }) {
@@ -23,8 +23,10 @@ export function Footer({ lang = 'en', onChangeLang }: FooterProps) {
       <div className="container mx-auto px-6 py-4 pb-6 md:py-6">
         <div className="flex flex-col items-center gap-3 sm:flex-row sm:justify-between">
           <div className="flex items-center gap-5">
-            <a href="https://youtube.com/@TheDeepValues" target="_blank" rel="noopener noreferrer" className="text-white/80 hover:text-white transition-colors" aria-label="YouTube">
-              <Youtube size={18} />
+            {/* YouTube by name, not by icon: YouTube's brand rules forbid recolouring its icon and set a
+                minimum icon height of 100 px on screen (brand.youtube/youtube-icon). Compliance review 2026-12-04. */}
+            <a href="https://www.youtube.com/@TheDeepValues" target="_blank" rel="noopener noreferrer" className="text-sm font-medium text-white/80 hover:text-white transition-colors">
+              YouTube
             </a>
             <a href="https://podcasts.apple.com/us/podcast/deep-value-investing/id1811057697" target="_blank" rel="noopener noreferrer" className="text-white/80 hover:text-white transition-colors" aria-label="Podcast">
               <Podcast size={18} />

@@ -1,0 +1,25 @@
+Official YouTube icon files, unmodified (digital PNGs, 1255 x 1075 px).
+
+Source: YouTube brand resources, https://brand.youtube/youtube-icon
+Download: https://www.gstatic.com/marketing-cms/78/29/3e68a1414bb28d0b7e47b44c3c91/youtube-icon.zip
+  (YouTube_Icon/Digital/01 Red, 02 Almost Black, 03 White), downloaded 2026-12-04.
+The zip also holds .ai/.eps/.pdf masters; fetch it again rather than editing these files.
+
+Rules that apply (quoted from brand.youtube, 2026-12-04):
+- "The logo icon is provided in three color variations: full-color, monochromatic black, and monochromatic
+  white. The triangle in the full-color red icon must always be white."
+- "If it's difficult to see the full-color icon over a specific color or image you can use a monochrome icon
+  instead."
+- Clear space: "We use the triangle within our icon to define a minimum clear space around our logos. Make sure
+  no other elements encroach this clear space."
+- Minimum size: "their height should never be smaller than the following: Digital: 100px, Print: 3.1mm"
+- "Don't use the YouTube Icon in custom colorways"; no stroke, outline, drop shadow, rotation, skew, squash
+  or stretch.
+- Colors (brand.youtube/color): YouTube Red #FF0033, Almost Black #212121, White #FFFFFF.
+- Website footers (brand.youtube/promoting-your-channel): "When using YouTube inline with other social media
+  icons, you should use the YouTube icon rather than the YouTube logo, being mindful of our logo usage and
+  clear space guidelines."
+
+These files are kept here, outside public/, so they are not served. No page uses them today: every place that
+showed a YouTube icon was smaller than the 100 px minimum, so it now links with the plain word "YouTube".
+Use one of these files unmodified, at 100 px tall or more with the clear space above, if an icon is ever wanted.
