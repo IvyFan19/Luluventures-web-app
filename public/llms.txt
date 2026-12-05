@@ -72,6 +72,7 @@ Value investing; intrinsic value (discounted cash flow, owner earnings, two-stag
 - [Buffett Indicator app home page](https://deepvalues.ai/buffett-indicator/) — what the two gauges mean, features, FAQ and store links for both platforms
 - [Buffett Indicator for iPhone](https://apps.apple.com/us/app/buffett-indicator/id6747404614) — market-valuation gauge, a one-time purchase ($5.99 in the US store)
 - [Buffett Indicator & Shiller PE for Android](https://play.google.com/store/apps/details?id=com.luluventures.bubblewatch.android) — the same app on Android, a one-time purchase ($5.99 in the US store)
+- Buffett Lens (https://buffett.md): voice-first app; every number shown or spoken traces to a company filing; investing methods are named by method; not investment advice. Independent app by Lulu Ventures LLC, not affiliated with or endorsed by Warren Buffett or Berkshire Hathaway. Ask about a public company out loud; the answer draws itself as a chart from the company's filed numbers.
 - [DeepValues Research](https://research.deepvalues.ai/) — open-source Buffett-style company reports, market memos and investor studies, CC BY 4.0. For agents: https://research.deepvalues.ai/for-agents/ and https://research.deepvalues.ai/llms.txt
 - [Developer API, MCP server and x402](https://app.deepvalues.ai/developers)
 - [Margin of Safety Weekly](https://app.deepvalues.ai/letter) — the DeepValues email, every Saturday; no account needed
