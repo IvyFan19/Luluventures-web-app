@@ -34,6 +34,14 @@ const appHtmlRewrite = (): Plugin => ({
 // Build-only: emit /<slug>/index.html for every language in scripts/site-locales.mjs (e.g. /de/, /zh-hant/),
 // the landing page prerendered from public/locales/<code>.json (scripts/prerender-locale.mjs), so crawlers
 // read each language as HTML. The in-browser language switch keeps working on every page through /i18n.js.
+// The brand line (founder decision 2026-12-05) leads the head description of the Chinese pages, as it leads the
+// English one in index.html. Verbatim, no qualifier; other languages have no approved wording, so they keep theirs.
+const BRAND_LEAD: Record<string, string> = {
+  'zh-Hant': '全球第一的 AI 原生價值投資 App。',
+  zh: '全球第一的 AI 原生价值投资 App。',
+};
+const brandLead = (code: string, text: string): string => (BRAND_LEAD[code] ?? '') + text;
+
 const localeLandings = (): Plugin => ({
   name: 'locale-landings',
   apply: 'build',
@@ -55,9 +63,9 @@ const localeLandings = (): Plugin => ({
           homeUrl: `${SITE_ORIGIN}/`,
           // Head strings: seo.title carries the landing keywords in each language; the hero subtitle describes the page
           title: strings['seo.title'],
-          description: strings['hero.subtitle'],
+          description: brandLead(loc.code, strings['hero.subtitle']),
           ogLocale: loc.og,
-          appDescription: strings['hero.subtitle'],
+          appDescription: brandLead(loc.code, strings['hero.subtitle']),
         }),
       });
     }
