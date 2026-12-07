@@ -107,6 +107,7 @@
   "privacy.3fa0dd18f601": "To exercise rights that require a manual step, email <a href=\"mailto:team@deepvalues.ai\">team@deepvalues.ai</a>. The team reads every request and replies as soon as possible. You will not be retaliated against for exercising a privacy right.",
   "privacy.a3e800911226": "9. Data retention",
   "privacy.201ada8d12b9": "<strong>Account data</strong> — kept while your account is active; deleted within 30 days of account deletion.",
+  "privacy.8cdecc1cdd65": "<strong>One exception</strong> — after you delete your account we keep, for up to 12 months, a one-way code derived from your sign-in details. It cannot be used to identify or contact you, and we use it only so that starter credits, invite rewards and trial periods are given once per person. It is then deleted automatically.",
   "privacy.0674fca77ba6": "<strong>Briefings &amp; chat history</strong> — kept until you delete them, or indefinitely if you keep them.",
   "privacy.9b315703ffd3": "<strong>Buffett Lens raw audio</strong> — not stored on our servers. Streamed to Microsoft Azure for real-time transcription; Azure does not retain the audio after the transcription completes.",
   "privacy.1c6f036a8e25": "<strong>Billing records</strong> — retained for 7 years to comply with US tax and accounting law.",
