@@ -107,6 +107,7 @@
   "privacy.3fa0dd18f601": "Para exercer direitos que exigem uma etapa manual, envie um e-mail para <a href=\"mailto:team@deepvalues.ai\">team@deepvalues.ai</a>. A equipe lê todas as solicitações e responde assim que possível. Você não sofrerá retaliação por exercer um direito de privacidade.",
   "privacy.a3e800911226": "9. Retenção de dados",
   "privacy.201ada8d12b9": "<strong>Dados da conta</strong> — mantidos enquanto sua conta estiver ativa; excluídos em até 30 dias após a exclusão da conta.",
+  "privacy.8cdecc1cdd65": "<strong>Uma exceção</strong> — depois que você exclui sua conta, mantemos, por até 12 meses, um código unidirecional derivado dos seus dados de acesso. Ele não pode ser usado para identificar você nem para entrar em contato com você, e nós o usamos apenas para que os créditos iniciais, as recompensas por convite e os períodos de teste sejam concedidos uma única vez por pessoa. Depois disso, ele é excluído automaticamente.",
   "privacy.0674fca77ba6": "<strong>Relatórios de análise &amp; histórico de conversas</strong> — mantidos até você excluí-los, ou por tempo indeterminado se você os mantiver.",
   "privacy.9b315703ffd3": "<strong>Áudio bruto do Buffett Lens</strong> — não é armazenado em nossos servidores. É transmitido ao Microsoft Azure para transcrição em tempo real; o Azure não retém o áudio após a conclusão da transcrição.",
   "privacy.1c6f036a8e25": "<strong>Registros de cobrança</strong> — retidos por 7 anos para cumprir a legislação tributária e contábil dos EUA.",

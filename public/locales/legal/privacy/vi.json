@@ -107,6 +107,7 @@
   "privacy.3fa0dd18f601": "Để thực hiện những quyền cần xử lý thủ công, hãy gửi email đến <a href=\"mailto:team@deepvalues.ai\">team@deepvalues.ai</a>. Đội ngũ đọc mọi yêu cầu và phản hồi sớm nhất có thể. Bạn sẽ không bị trả đũa vì thực hiện quyền riêng tư của mình.",
   "privacy.a3e800911226": "9. Lưu giữ dữ liệu",
   "privacy.201ada8d12b9": "<strong>Dữ liệu tài khoản</strong> — được giữ khi tài khoản còn hoạt động; được xóa trong vòng 30 ngày sau khi xóa tài khoản.",
+  "privacy.8cdecc1cdd65": "<strong>Một ngoại lệ</strong> — sau khi bạn xóa tài khoản, chúng tôi lưu giữ, trong tối đa 12 tháng, một mã một chiều được tạo từ thông tin đăng nhập của bạn. Mã này không thể được dùng để nhận dạng hoặc liên hệ với bạn, và chúng tôi chỉ dùng nó để tín dụng khởi đầu, phần thưởng mời bạn bè và thời gian dùng thử chỉ được cấp một lần cho mỗi người. Sau đó mã này được xóa tự động.",
   "privacy.0674fca77ba6": "<strong>Báo cáo nghiên cứu &amp; lịch sử trò chuyện</strong> — được giữ đến khi bạn xóa, hoặc vô thời hạn nếu bạn giữ lại.",
   "privacy.9b315703ffd3": "<strong>Âm thanh thô của Buffett Lens</strong> — không được lưu trên máy chủ của chúng tôi. Được truyền trực tiếp đến Microsoft Azure để chuyển thành văn bản theo thời gian thực; Azure không giữ lại âm thanh sau khi quá trình chuyển thành văn bản hoàn tất.",
   "privacy.1c6f036a8e25": "<strong>Hồ sơ thanh toán</strong> — được lưu giữ trong 7 năm để tuân thủ luật thuế và kế toán Hoa Kỳ.",
