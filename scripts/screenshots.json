@@ -1,0 +1,163 @@
+{
+  "about": "Every picture on the site that shows a reading, a price or a filing date. Checked by scripts/check-screenshots.mjs; how to recapture is in doc/screenshots.md. Never edit a number into a picture: every number is what the product showed on capturedOn.",
+  "folders": [
+    "public/images/app",
+    "public/images/buffett-indicator"
+  ],
+  "notScreenshots": [
+    "public/images/buffett-indicator/app-icon-256.png"
+  ],
+  "screenshots": [
+    {
+      "file": "public/images/app/macro-buffett-indicator.webp",
+      "usedOn": [
+        "/ (hero phone, back)"
+      ],
+      "shows": "Buffett Indicator 219.7, 'As of Dec 9, 2026'",
+      "capturedOn": "2026-12-09",
+      "maxAgeDays": 90,
+      "source": "DeepValues iOS, main 521a2de8 (12.08 build 2000), DV-Demo-Capture simulator (iPhone 17), live data",
+      "sha256": "2acb23e7cbbb8d7308b96f2ec4530e755366a115fdce2a397246bf9586008a14"
+    },
+    {
+      "file": "public/images/app/intrinsic-value-nvda.webp",
+      "usedOn": [
+        "/ (hero phone, front)",
+        "/ (feature tour, slide 1)"
+      ],
+      "shows": "NVDA price $132.82 (Close, Dec 9), Buffett-method value about $196",
+      "capturedOn": "2026-12-09",
+      "maxAgeDays": 90,
+      "source": "DeepValues iOS, main 521a2de8 (12.08 build 2000), DV-Demo-Capture simulator (iPhone 17), live data",
+      "sha256": "05889e41878cb750935f4e179813219db3a9c333f6dde5e06ecb5583cc11fd15"
+    },
+    {
+      "file": "public/images/app/guru-portfolio-buffett.webp",
+      "usedOn": [
+        "/ (feature tour, slide 2)"
+      ],
+      "shows": "Berkshire Hathaway 13F: $304.2B, 30 positions, 'As of Q3 2026'",
+      "capturedOn": "2026-12-09",
+      "maxAgeDays": 90,
+      "source": "DeepValues iOS, main 521a2de8 (12.08 build 2000), DV-Demo-Capture simulator (iPhone 17), live data",
+      "sha256": "7eace1b24cd9dabed6b5d152aeac252d51efe091f9b984416d851c444909d4c4"
+    },
+    {
+      "file": "public/images/app/film-poster.webp",
+      "usedOn": [
+        "/ (film poster)",
+        "/ (VideoObject thumbnailUrl)"
+      ],
+      "shows": "poster frame of the 56-second film: small app screens with Buffett Indicator 229.3 and KO $97.44, dated Nov 12",
+      "capturedOn": "2026-11-12",
+      "maxAgeDays": 365,
+      "source": "Poster of the film published 2026-11-13; replace it together with the film",
+      "sha256": "9b57ce160e8a2216f666f5d25ed7c3cacc6a327f161a1e0a30971840a0adb753"
+    },
+    {
+      "file": "public/images/buffett-indicator/ios-01_indicator.webp",
+      "usedOn": [
+        "/buffett-indicator/ (hero)",
+        "/buffett-indicator/ (MobileApplication screenshot)"
+      ],
+      "shows": "Buffett Indicator 219.7, 'Close · Dec 9'",
+      "capturedOn": "2026-12-09",
+      "maxAgeDays": 90,
+      "source": "Buffett Indicator iOS, main d646ccd, DV-Demo-Capture simulator (iPhone 17), live data, in the App Store listing frame",
+      "sha256": "02c0bcbcd538de99b23f32042cdd655e87b2b60a909d5be315c1faa71756ea03"
+    },
+    {
+      "file": "public/images/buffett-indicator/ios-05_shiller.webp",
+      "usedOn": [
+        "/buffett-indicator/ (gallery)",
+        "/buffett-indicator/ (MobileApplication screenshot)"
+      ],
+      "shows": "Shiller PE 37.6x, 'Close · Dec 9'",
+      "capturedOn": "2026-12-09",
+      "maxAgeDays": 90,
+      "source": "Buffett Indicator iOS, main d646ccd, DV-Demo-Capture simulator (iPhone 17), live data, in the App Store listing frame",
+      "sha256": "2cec94a3e8e325558be10cfc70f92f78234f4680ec219d901a59b037720bfc0c"
+    },
+    {
+      "file": "public/images/buffett-indicator/android-02_buffett_dark.webp",
+      "usedOn": [
+        "/buffett-indicator/ (gallery)",
+        "/buffett-indicator/ (MobileApplication screenshot)"
+      ],
+      "shows": "Buffett Indicator 219.7, 'Record updated: Dec 09, 2026 19:30 EST'",
+      "capturedOn": "2026-12-09",
+      "maxAgeDays": 90,
+      "source": "Buffett Indicator & Shiller PE Android, main ac43e8a (1.1.0 debug), dv_pixel8 emulator, live data, in the Play listing frame",
+      "sha256": "f75d37d999e47281626c979d9bfef878ffdc94315853d5fcecb8b6648110d2f5"
+    },
+    {
+      "file": "public/images/buffett-indicator/android-03_widget_home.webp",
+      "usedOn": [
+        "/buffett-indicator/ (gallery)",
+        "/buffett-indicator/ (MobileApplication screenshot)"
+      ],
+      "shows": "home-screen widget reading 219.7 under the date 'Wed, Dec 9'",
+      "capturedOn": "2026-12-09",
+      "maxAgeDays": 90,
+      "source": "Buffett Indicator & Shiller PE Android, main ac43e8a (1.1.0 debug), dv_pixel8 emulator, live data, in the Play listing frame",
+      "sha256": "e20fb1c227799e9ae2d89c00ca2a423f8fe755435eaf5980d78e265fcf23f351"
+    },
+    {
+      "file": "public/images/buffett-indicator/og-1200x630.jpg",
+      "usedOn": [
+        "/buffett-indicator/ (og:image, twitter:image, primaryImageOfPage)"
+      ],
+      "shows": "social card built from ios-01_indicator and android-02_buffett_dark: 219.7 twice, 'Record updated: Dec 09, 2026'",
+      "capturedOn": "2026-12-09",
+      "maxAgeDays": 90,
+      "source": "Rebuilt from the two screens above; rebuild it whenever either changes",
+      "sha256": "5e7cb1369220e934b7856b766f085918533d8e08e5c9b613379aa6fadb8731a6"
+    },
+    {
+      "file": "public/images/buffett-indicator/ios-02_history.webp",
+      "usedOn": [
+        "/buffett-indicator/ (gallery)",
+        "/buffett-indicator/ (MobileApplication screenshot)"
+      ],
+      "shows": "history chart with the pointer on a labelled past day: 'Sep 17, 2024, 191.98%'; the line ends in late 2025",
+      "capturedOn": "2025-11-24",
+      "maxAgeDays": 365,
+      "source": "App Store listing screenshot (date estimated from the set it came with)",
+      "exception": {
+        "until": "2027-03-31",
+        "why": "needs a finger on the chart; the reading is labelled with its own past date"
+      },
+      "sha256": "b7a7e2f0b2a8dc43045bf11019035472e12784f613aaac04c46c7ed931aed78d"
+    },
+    {
+      "file": "public/images/buffett-indicator/ios-03_alerts.webp",
+      "usedOn": [
+        "/buffett-indicator/ (gallery)"
+      ],
+      "shows": "lock-screen notification 'Today's Buffett Indicator: 215.8' on 'Mon Nov 24' (2025)",
+      "capturedOn": "2025-11-24",
+      "maxAgeDays": 365,
+      "source": "App Store listing screenshot, photographed on a real iPhone",
+      "exception": {
+        "until": "2027-03-31",
+        "why": "needs a real iPhone lock screen with a real alert; no year is visible"
+      },
+      "sha256": "461f2f296048e1e0b899fabc5e2b56e741c97f8098db9f7b07803a63a2b009f9"
+    },
+    {
+      "file": "public/images/buffett-indicator/ios-04_widget.webp",
+      "usedOn": [
+        "/buffett-indicator/ (gallery)"
+      ],
+      "shows": "widget gallery with the gauge at 216, no date",
+      "capturedOn": "2025-11-24",
+      "maxAgeDays": 365,
+      "source": "App Store listing screenshot (date estimated from the set it came with)",
+      "exception": {
+        "until": "2027-03-31",
+        "why": "needs the widget gallery on a real iPhone; no date is visible"
+      },
+      "sha256": "5ee21416bc8358e9eeafe4ad203b7b422b43dbbb43e7fb2859e7ef3d4d9b0c59"
+    }
+  ]
+}
