@@ -5,13 +5,15 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "node scripts/check-screenshots.mjs --age=warn && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
     "test": "vitest",
     "test:ui": "vitest --ui",
     "test:coverage": "vitest --coverage",
     "test:i18n": "node scripts/test-i18n.cjs && node scripts/test-i18n-switcher.cjs",
+    "test:screenshots": "node scripts/test-screenshots.mjs",
+    "check:screenshots": "node scripts/check-screenshots.mjs",
     "i18n:translate": "node scripts/translate-locales.mjs",
     "i18n:sitemap": "node scripts/gen-sitemap.mjs"
   },
