@@ -1918,6 +1918,7 @@
             <input type="hidden" name="locale" value="en" />
             <input type="hidden" name="src" value="landing-section" />
             <input type="hidden" name="return_to" value="https://deepvalues.ai/" />
+            <input type="hidden" name="form_token" value="" />
             <p id="letterStatus" class="lt-status" role="status" aria-live="polite" hidden>
               <span class="lt-msg" data-msg="check-inbox" data-i18n="letter.checkInbox" hidden>Almost done: check your inbox and tap the link to confirm.</span>
               <span class="lt-msg" data-msg="error" data-i18n="letter.error" hidden>Something went wrong on our side. Please try again in a minute.</span>
@@ -2047,6 +2048,7 @@
             <input type="hidden" name="locale" value="en" />
             <input type="hidden" name="src" value="landing-footer" />
             <input type="hidden" name="return_to" value="https://deepvalues.ai/" />
+            <input type="hidden" name="form_token" value="" />
             <p id="footerLetterStatus" class="lt-status" role="status" aria-live="polite" hidden>
               <span class="lt-msg" data-msg="check-inbox" data-i18n="letter.checkInbox" hidden>Almost done: check your inbox and tap the link to confirm.</span>
               <span class="lt-msg" data-msg="error" data-i18n="letter.error" hidden>Something went wrong on our side. Please try again in a minute.</span>
@@ -2262,6 +2264,31 @@
         var forms = Array.prototype.slice.call(document.querySelectorAll('[data-letter-form]'));
         if (!forms.length) return;
 
+        // Human check (app lib/letter/form-token): a signed token fetched when the page loads and sent back
+        // as form_token. The server drops a signup without one (and still answers "check-inbox"), so a
+        // submit faster than the token's minimum age waits out the rest, and a stale token is refreshed.
+        var TOKEN_URL = 'https://app.deepvalues.ai/api/letter/form-token';
+        var tok = null;   // { value, at, minAge, maxAge }
+        function getToken() {
+          if (!window.fetch) return Promise.resolve(null);
+          return fetch(TOKEN_URL, { method: 'GET', mode: 'cors', credentials: 'omit', cache: 'no-store' })
+            .then(function (r) { return r.json(); })
+            .then(function (j) {
+              if (j && j.token) tok = { value: j.token, at: Date.now(), minAge: j.min_age_ms || 3000, maxAge: j.max_age_ms || 7200000 };
+              return tok;
+            }, function () { return tok; });
+        }
+        // A token old enough to use: refreshed if missing or near expiry, then the minimum age waited out.
+        function readyToken() {
+          var p = (!tok || Date.now() - tok.at > tok.maxAge - 60000) ? getToken() : Promise.resolve(tok);
+          return p.then(function (t) {
+            if (!t) return null;
+            var wait = Math.max(0, t.minAge - (Date.now() - t.at));
+            return new Promise(function (done) { setTimeout(function () { done(t.value); }, wait ? wait + 250 : 0); });
+          });
+        }
+        getToken();
+
         // The page's current language, as /i18n.js set it on <html lang>.
         function pageLocale() {
           return document.documentElement.getAttribute('lang') || 'en';
@@ -2338,17 +2365,20 @@
             if (!window.fetch || form.getAttribute('data-native') === '1') return;   // plain POST
             e.preventDefault();
             if (form.getAttribute('aria-busy') === 'true') return;
+            form.setAttribute('aria-busy', 'true');
+            if (button) button.disabled = true;
+            readyToken().then(function (token) {
+            field(form, 'form_token').value = token || '';
             var body = {
               email: String(email.value || '').trim(),
               locale: field(form, 'locale').value,
               src: field(form, 'src').value,
-              website: field(form, 'website').value
+              website: field(form, 'website').value,
+              form_token: token || ''
             };
             var ref = field(form, 'ref');
             if (ref && ref.value) body.ref = ref.value;
 
-            form.setAttribute('aria-busy', 'true');
-            if (button) button.disabled = true;
             showStatus(form, null);
 
             fetch(ENDPOINT, {
@@ -2379,6 +2409,7 @@
                 form.removeAttribute('aria-busy');
                 if (button) button.disabled = false;
               });
+            });
           });
         });
 
