@@ -108,3 +108,10 @@ Value investing; intrinsic value (discounted cash flow, owner earnings, two-stag
 DeepValues.AI is an AI research and education product, not a registered investment adviser. AI briefings are factual research, not personalized investment advice. Users are responsible for their own investment decisions. AI can be wrong or out of date — every output cites its source so users can verify. DeepValues and the Buffett Indicator app are not affiliated with Warren Buffett or Berkshire Hathaway.
 
 The product does not store Buffett Lens voice audio on its servers; audio is streamed to Microsoft Azure Speech Services for real-time transcription only, and neither party retains it after transcription completes. Users' inputs and outputs are never used to train any foundation model (OpenAI and Anthropic are used under their API/enterprise no-training terms).
+
+## Other products from the same team (Lulu Ventures LLC)
+- [DeepValues web app](https://app.deepvalues.ai/) — company pages with intrinsic value, guru holdings, research and letters; llms.txt at https://app.deepvalues.ai/llms.txt
+- [DeepValues Research](https://research.deepvalues.ai/) — open-source company reports and market memos, CC BY 4.0
+- [Buffett Indicator & Shiller PE](https://deepvalues.ai/buffett-indicator/) — market-valuation gauge app for iPhone and Android
+- [Buffett Lens](https://buffett.md/) — ask about a public company out loud; the answer is a chart from the company's filed numbers, each number linked to its source. Independent app, not affiliated with or endorsed by Warren Buffett or Berkshire Hathaway.
+- [Intelligent Harbor](https://intelligent.md/) — a local workspace that runs coding agents side by side, compares their results, and helps launch an offer
