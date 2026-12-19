@@ -1,0 +1,11 @@
+{
+  "_comment": "The one place for community invite links. A channel with an empty url is hidden on deepvalues.ai/community; while every url is empty the page says 'Opening soon'. Fill a url only after the lawyer's review and the founder's go. Order here = order on the page.",
+  "channels": [
+    { "id": "discord", "name": "Discord", "url": "", "wave": 1 },
+    { "id": "telegram", "name": "Telegram", "url": "", "wave": 1 },
+    { "id": "reddit", "name": "Reddit", "url": "", "wave": 1 },
+    { "id": "x", "name": "X Community", "url": "", "wave": 2 },
+    { "id": "facebook", "name": "Facebook Group", "url": "", "wave": 2 },
+    { "id": "whatsapp", "name": "WhatsApp Channel", "url": "", "wave": 2 }
+  ]
+}
