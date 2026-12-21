@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en" data-i18n-bundle="community">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Same no-flash guard as the landing page (lifted by i18n.js, or after 2.5 s regardless). -->
+    <script>
+      (function () {
+        try {
+          var m = /[?&](?:lang|hl)=([^&#]*)/i.exec(location.search), l = m ? decodeURIComponent(m[1]) : null;
+          if (!l) { try { l = sessionStorage.getItem('dv_locale_choice_visit') || localStorage.getItem('dv_locale_choice'); } catch (e) {} }
+          if (!l) l = (navigator.languages && navigator.languages[0]) || navigator.language || 'en';
+          if (!/^en\b/i.test(l)) {
+            var d = document.documentElement;
+            d.classList.add('i18n-pending');
+            setTimeout(function () { d.classList.remove('i18n-pending'); }, 2500);
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <style>.i18n-pending [data-i18n], .i18n-pending [data-i18n-html] { visibility: hidden; }</style>
+    <link rel="icon" href="/brand/favicon-black.ico" sizes="16x16 32x32 48x48" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Join the DeepValues community</title>
+    <meta name="description" content="Share ideas and feedback with the DeepValues team, discuss your own investment ideas with other value investors, and get rewarded when your idea ships." />
+    <link rel="canonical" href="https://deepvalues.ai/community" />
+    <meta property="og:title" content="Join the DeepValues community" />
+    <meta property="og:url" content="https://deepvalues.ai/community" />
+    <script src="/analytics.js" defer></script>
+    <script src="/i18n.js?v=27loc1" defer></script>
+    <style>
+      :root { color-scheme: light dark; --fg: #1d1d1f; --muted: #6e6e73; --bg: #fbfbfd; --card: #fff; --line: rgba(15,23,60,.1); --accent: #946515; }
+      @media (prefers-color-scheme: dark) { :root { --fg: #f5f5f7; --muted: #a1a1a6; --bg: #000; --card: #1d1d1f; --line: rgba(255,255,255,.14); --accent: #f4cc77; } }
+      * { box-sizing: border-box; }
+      body { margin: 0; font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: var(--fg); background: var(--bg); }
+      main { max-width: 760px; margin: 0 auto; padding: 48px 20px 80px; }
+      .top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 40px; }
+      .top a { color: var(--fg); font-weight: 700; text-decoration: none; }
+      h1 { font-size: 44px; line-height: 1.1; letter-spacing: -0.03em; margin: 0 0 16px; }
+      h2 { font-size: 24px; margin: 48px 0 12px; }
+      .lede { font-size: 20px; color: var(--muted); margin: 0; }
+      ul.points, ul.rules { padding-left: 20px; }
+      ul.points li, ul.rules li { margin: 6px 0; }
+      .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 14px; margin-top: 12px; }
+      .card { display: block; padding: 20px; border: 1px solid var(--line); border-radius: 16px; background: var(--card); color: var(--fg); text-decoration: none; }
+      .card:hover { border-color: var(--accent); }
+      .card strong { display: block; font-size: 19px; }
+      .card span { color: var(--muted); font-size: 15px; }
+      .soon { padding: 24px; border: 1px solid var(--line); border-radius: 16px; background: var(--card); }
+      .soon p { margin: 0 0 12px; }
+      form { display: flex; gap: 8px; flex-wrap: wrap; }
+      input[type=email] { flex: 1 1 220px; font: inherit; padding: 10px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--fg); }
+      button { font: inherit; font-weight: 600; padding: 10px 18px; border: 0; border-radius: 10px; background: var(--fg); color: var(--bg); cursor: pointer; }
+      .fine { font-size: 14px; color: var(--muted); margin-top: 10px; }
+      .hp { position: absolute; left: -9999px; }
+      footer { margin-top: 56px; font-size: 14px; color: var(--muted); }
+      footer a { color: var(--muted); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="top"><a href="/">DeepValues</a><span data-locale-switcher></span></div>
+
+      <h1 data-i18n="community.title">Join the DeepValues community</h1>
+      <p class="lede" data-i18n="community.lede">A place for value investors and the people who build DeepValues.</p>
+
+      <ul class="points">
+        <li data-i18n="community.point1">Share ideas and feedback: tell us what to build next and what to fix.</li>
+        <li data-i18n="community.point2">Discuss your own investment ideas, write-ups and questions with other members.</li>
+        <li data-i18n="community.point3">Members whose ideas ship get rewards.</li>
+      </ul>
+
+      <h2 data-i18n="community.channelsHeading">Where to find us</h2>
+      <div class="cards" id="channelCards" hidden></div>
+
+      <!-- Shown while public/community-channels.json has no channel with a url. -->
+      <div class="soon" id="openingSoon">
+        <p><strong data-i18n="community.soonTitle">Opening soon.</strong>
+          <span data-i18n="community.soonBody">Get the Margin of Safety Weekly and we will announce it there first.</span></p>
+        <form data-community-notify action="https://app.deepvalues.ai/api/letter/subscribe" method="post">
+          <input type="email" name="email" required autocomplete="email" maxlength="254" placeholder="you@example.com" data-i18n-attr="aria-label:community.emailLabel" aria-label="Email address" />
+          <button type="submit"><span data-i18n="community.notify">Notify me</span></button>
+          <label class="hp" aria-hidden="true">Website <input type="text" name="website" value="" tabindex="-1" autocomplete="off" /></label>
+          <input type="hidden" name="locale" value="en" />
+          <input type="hidden" name="src" value="community-hub" />
+          <input type="hidden" name="return_to" value="https://deepvalues.ai/community" />
+          <input type="hidden" name="form_token" value="" />
+        </form>
+        <p class="fine" id="notifyStatus" role="status" aria-live="polite"></p>
+        <p class="fine"><span data-i18n="community.consent">One email every Saturday. Unsubscribe any time.</span>
+          <a href="/privacy.html#memo" data-i18n="community.privacy">Privacy Policy</a></p>
+      </div>
+
+      <h2 data-i18n="community.rulesHeading">House rules, in brief</h2>
+      <ul class="rules">
+        <li data-i18n="community.rule1">No pumping: no posts meant to move a price, no fake signals, no scams.</li>
+        <li data-i18n="community.rule2">No paid promotion. If anyone pays you to talk about a stock, you may not post it here.</li>
+        <li data-i18n="community.rule3">Education only. Member posts are personal opinions, not investment advice, and the DeepValues team never gives personal buy or sell advice.</li>
+        <li data-i18n="community.rule4">Be kind, keep private information private, and report anything that breaks these rules.</li>
+      </ul>
+
+      <footer>
+        <a href="/" data-i18n="community.home">DeepValues home</a> ·
+        <a href="/privacy.html" data-i18n="community.privacy">Privacy Policy</a> ·
+        <a href="/terms.html" data-i18n="community.terms">Terms</a> ·
+        <span>Lulu Ventures LLC</span>
+      </footer>
+    </main>
+
+    <script>
+      // Channel cards come from /community-channels.json, the single config for invite links.
+      // A channel with no url is hidden; while none has a url, the "Opening soon" block stays.
+      (function () {
+        var cards = document.getElementById('channelCards');
+        var soon = document.getElementById('openingSoon');
+        fetch('/community-channels.json', { cache: 'no-cache' })
+          .then(function (r) { return r.ok ? r.json() : { channels: [] }; })
+          .then(function (cfg) {
+            var live = (cfg.channels || []).filter(function (c) { return c && /^https:\/\//.test(c.url || ''); });
+            if (!live.length) return;
+            live.forEach(function (c) {
+              var a = document.createElement('a');
+              a.className = 'card';
+              a.href = c.url;
+              a.target = '_blank';
+              a.rel = 'noopener noreferrer';
+              a.setAttribute('data-ga-event', 'community_join_' + c.id);
+              var name = document.createElement('strong');
+              name.textContent = c.name;
+              var cta = document.createElement('span');
+              cta.setAttribute('data-i18n', 'community.join');
+              cta.textContent = 'Join';
+              a.appendChild(name);
+              a.appendChild(cta);
+              a.addEventListener('click', function () { try { if (window.gtag) window.gtag('event', 'community_join', { channel: c.id }); } catch (e) {} });
+              cards.appendChild(a);
+            });
+            cards.hidden = false;
+            soon.hidden = true;
+          })
+          .catch(function () {});
+      })();
+
+      // "Notify me" reuses the Margin of Safety Weekly signup (double opt-in, human-check token), src=community-hub.
+      (function () {
+        var form = document.querySelector('[data-community-notify]');
+        var status = document.getElementById('notifyStatus');
+        if (!form || !window.fetch) return;
+        var tok = null;
+        function getToken() {
+          return fetch('https://app.deepvalues.ai/api/letter/form-token', { mode: 'cors', credentials: 'omit', cache: 'no-store' })
+            .then(function (r) { return r.json(); })
+            .then(function (j) { if (j && j.token) tok = { value: j.token, at: Date.now(), minAge: j.min_age_ms || 3000 }; return tok; }, function () { return tok; });
+        }
+        getToken();
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var btn = form.querySelector('button');
+          btn.disabled = true;
+          (tok ? Promise.resolve(tok) : getToken()).then(function (t) {
+            var wait = t ? Math.max(0, t.minAge - (Date.now() - t.at)) : 0;
+            return new Promise(function (done) { setTimeout(function () { done(t ? t.value : ''); }, wait ? wait + 250 : 0); });
+          }).then(function (token) {
+            return fetch(form.action, {
+              method: 'POST', mode: 'cors', credentials: 'omit',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                email: String(form.email.value || '').trim(),
+                locale: document.documentElement.getAttribute('lang') || 'en',
+                src: 'community-hub',
+                website: form.website.value,
+                form_token: token
+              })
+            }).then(function (r) { return r.json().then(function (d) { return r.ok && d && d.status === 'check-inbox'; }); });
+          }).then(function (ok) {
+            status.textContent = ok ? 'Almost done: check your inbox and tap the link to confirm.' : 'Something went wrong on our side. Please try again in a minute.';
+            if (ok) form.email.value = '';
+          }, function () {
+            status.textContent = 'Something went wrong on our side. Please try again in a minute.';
+          }).then(function () { btn.disabled = false; });
+        });
+      })();
+    </script>
+  </body>
+</html>

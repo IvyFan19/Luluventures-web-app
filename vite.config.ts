@@ -23,6 +23,8 @@ const appHtmlRewrite = (): Plugin => ({
         req.url = '/app.html' + url.slice(pathOnly.length);
       } else if (pathOnly === '/privacy/buffett-indicator') {
         req.url = '/privacy/buffett-indicator/index.html' + url.slice(pathOnly.length);
+      } else if (pathOnly === '/community') {
+        req.url = '/community/index.html' + url.slice(pathOnly.length);
       } else if (pathOnly === '/buffett-indicator') {
         req.url = '/buffett-indicator/index.html' + url.slice(pathOnly.length);
       }
@@ -117,6 +119,8 @@ export default defineConfig({
         'privacy-buffett-indicator': resolve(__dirname, 'privacy/buffett-indicator/index.html'),
         // Landing page for the Buffett Indicator app (iOS) / Buffett Indicator & Shiller PE (Android)
         'buffett-indicator': resolve(__dirname, 'buffett-indicator/index.html'),
+        // Community hub (/community): channel cards from public/community-channels.json
+        community: resolve(__dirname, 'community/index.html'),
         // Static API references landing page
         api: resolve(__dirname, 'api.html'),
       },
