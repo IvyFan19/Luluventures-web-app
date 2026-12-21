@@ -5,7 +5,7 @@
 In one sentence: DeepValues is a value-investing research app that shows what a company is worth by three valuation models, what well-known investors and members of Congress bought and sold, and AI research briefings that show their sources.
 
 - Who it is for: intelligent investors who do their own fundamental research on US-listed companies.
-- What it costs: the Basic plan is $0 with no card; Plus is $9.99 a month or $79.99 a year, with a 7-day trial for first-time subscribers.
+- What it costs: the Basic plan is $0 with no card; Plus is $9.99 a month or $59.99 a year, with a 7-day trial for first-time subscribers.
 - Where to get it: on the web at https://app.deepvalues.ai, on iPhone (https://apps.apple.com/us/app/deepvalues/id6775568608) and on Android (https://play.google.com/store/apps/details?id=app.deepvalues.android).
 
 DeepValues.AI brings the kind of deep, multi-analyst stock research traditionally locked behind expensive Wall Street terminals to intelligent investors. The product runs an AI research pipeline that reads every SEC filing, earnings transcript, and 13F holding for a company, then produces a structured briefing covering business moat, intrinsic value, financials, smart-money positioning, and recent filings.
@@ -29,7 +29,7 @@ The brand premise: Wall Street works for Wall Street, not for you. DeepValues.AI
 The source of truth is the pricing page: https://app.deepvalues.ai/en/pricing
 
 - **Basic ($0, no card)** — 9 credits at signup, enough for 3 fresh briefings, then 0.75 credits a week (about one fresh briefing a month). Unlimited watchlist, every guru with a weekly email digest, the Buffett Indicator and Shiller PE, Buffett Lens, filings and AI filing summaries.
-- **Plus — $9.99/month or $79.99/year** — 7-day trial for first-time subscribers. About 6 fresh briefings a month (4 credits every week), a realtime email alert when a guru you follow moves, and every macro indicator with full history.
+- **Plus — $9.99/month or $59.99/year** — 7-day trial for first-time subscribers. About 6 fresh briefings a month (4 credits every week), a realtime email alert when a guru you follow moves, and every macro indicator with full history.
 - **Credits** — a fresh briefing costs 3 credits; opening one someone already ran costs 0.25. Credit packs top up either plan.
 - **API and MCP server** — live, paid per call from the same credits, no subscription. Docs, per-call prices and keys: https://app.deepvalues.ai/developers. MCP server: https://app.deepvalues.ai/api/mcp
 
