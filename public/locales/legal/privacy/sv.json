@@ -107,6 +107,7 @@
   "privacy.3fa0dd18f601": "För att utöva rättigheter som kräver manuell hantering, mejla <a href=\"mailto:team@deepvalues.ai\">team@deepvalues.ai</a>. Teamet läser varje begäran och svarar så snart som möjligt. Du kommer inte att utsättas för repressalier för att du utövar en integritetsrättighet.",
   "privacy.a3e800911226": "9. Lagring av uppgifter",
   "privacy.201ada8d12b9": "<strong>Kontouppgifter</strong> — sparas medan ditt konto är aktivt; raderas inom 30 dagar efter att kontot har raderats.",
+  "privacy.8cdecc1cdd65": "<strong>Ett undantag</strong> — när du har raderat ditt konto sparar vi, i högst 12 månader, en enkelriktad kod som härleds från dina inloggningsuppgifter. Den kan inte användas för att identifiera eller kontakta dig, och vi använder den bara för att startkrediter, inbjudningsbelöningar och provperioder ska ges en gång per person. Därefter raderas den automatiskt.",
   "privacy.0674fca77ba6": "<strong>Analysrapporter &amp; chatthistorik</strong> — sparas tills du raderar dem, eller på obestämd tid om du behåller dem.",
   "privacy.9b315703ffd3": "<strong>Buffett Lens råljud</strong> — lagras inte på våra servrar. Strömmas till Microsoft Azure för transkribering i realtid; Azure behåller inte ljudet efter att transkriberingen är klar.",
   "privacy.1c6f036a8e25": "<strong>Faktureringsunderlag</strong> — sparas i 7 år för att följa amerikansk skatte- och bokföringslagstiftning.",

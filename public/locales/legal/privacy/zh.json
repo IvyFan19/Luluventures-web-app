@@ -107,6 +107,7 @@
   "privacy.3fa0dd18f601": "如需行使需要人工处理的权利，请发送邮件至 <a href=\"mailto:team@deepvalues.ai\">team@deepvalues.ai</a>。团队会阅读每一项请求，并尽快回复。您不会因行使隐私权而受到报复。",
   "privacy.a3e800911226": "9. 数据保留",
   "privacy.201ada8d12b9": "<strong>账户数据</strong> — 在您的账户处于有效状态期间保留；在账户删除后的 30 天内删除。",
+  "privacy.8cdecc1cdd65": "<strong>一个例外</strong> — 在您删除账户后，我们会保留一个由您的登录信息生成的单向代码，最长保留 12 个月。它无法用于识别您的身份或与您联系，我们仅用它来确保新用户积分、邀请奖励和试用期对每个人只提供一次。期满后它会被自动删除。",
   "privacy.0674fca77ba6": "<strong>研究简报 &amp; 聊天记录</strong> — 保留至您删除为止；如果您不删除，则无限期保留。",
   "privacy.9b315703ffd3": "<strong>Buffett Lens 原始音频</strong> — 不存储在我们的服务器上。音频以流式传输方式发送至 Microsoft Azure 进行实时转录；转录完成后，Azure 不会保留音频。",
   "privacy.1c6f036a8e25": "<strong>账单记录</strong> — 保留 7 年，以遵守美国税务和会计法律。",

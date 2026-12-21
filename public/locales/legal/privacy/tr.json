@@ -107,6 +107,7 @@
   "privacy.3fa0dd18f601": "Manuel işlem gerektiren haklarınızı kullanmak için <a href=\"mailto:team@deepvalues.ai\">team@deepvalues.ai</a> adresine e-posta gönderin. Ekibimiz her talebi okur ve mümkün olan en kısa sürede yanıtlar. Bir gizlilik hakkınızı kullandığınız için size karşı misillemede bulunulmaz.",
   "privacy.a3e800911226": "9. Veri saklama",
   "privacy.201ada8d12b9": "<strong>Hesap verileri</strong> — hesabınız aktif olduğu sürece saklanır; hesabın silinmesinden itibaren 30 gün içinde silinir.",
+  "privacy.8cdecc1cdd65": "<strong>Bir istisna</strong> — hesabınızı sildikten sonra, oturum açma bilgilerinizden türetilen tek yönlü bir kodu en fazla 12 ay boyunca saklarız. Bu kod kimliğinizi belirlemek veya sizinle iletişim kurmak için kullanılamaz; onu yalnızca başlangıç kredilerinin, davet ödüllerinin ve deneme sürelerinin kişi başına bir kez verilmesini sağlamak için kullanırız. Ardından otomatik olarak silinir.",
   "privacy.0674fca77ba6": "<strong>Araştırma raporları &amp; sohbet geçmişi</strong> — siz silene kadar veya saklamayı seçerseniz süresiz olarak tutulur.",
   "privacy.9b315703ffd3": "<strong>Buffett Lens ham ses verileri</strong> — sunucularımızda saklanmaz. Gerçek zamanlı yazıya döküm için Microsoft Azure'a akış halinde iletilir; Azure, yazıya döküm tamamlandıktan sonra ses verilerini saklamaz.",
   "privacy.1c6f036a8e25": "<strong>Faturalama kayıtları</strong> — ABD vergi ve muhasebe mevzuatına uymak için 7 yıl saklanır.",
