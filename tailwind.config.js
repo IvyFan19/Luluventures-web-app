@@ -4,7 +4,7 @@ export default {
     './index.html',
     './src/main.tsx',
     './src/App.tsx',
-    './src/components/{ArticleDetailPage,Footer,Header,HomePage,LoginPage,MarkdownRenderer,ResearchAnalysisPage}.tsx',
+    './src/components/{Footer,Header,HomePage,LoginPage}.tsx',
   ],
   theme: {
     extend: {
