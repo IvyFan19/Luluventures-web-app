@@ -1,5 +1,5 @@
 import { Suspense, lazy, useCallback, useEffect, useState } from 'react';
-import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
+import { BrowserRouter as Router, Navigate, Routes, Route, useLocation } from 'react-router-dom';
 import { HomePage } from './components/HomePage';
 import { ensureAmplifyConfigured, loadAmplifyAuth } from './utils/loadAmplifyAuth';
 
@@ -13,18 +13,6 @@ const LoginPage = lazy(async () => {
   const module = await import('./components/LoginPage');
 
   return { default: module.LoginPage };
-});
-
-const ResearchAnalysisPage = lazy(async () => {
-  const module = await import('./components/ResearchAnalysisPage');
-
-  return { default: module.ResearchAnalysisPage };
-});
-
-const ArticleDetailPage = lazy(async () => {
-  const module = await import('./components/ArticleDetailPage');
-
-  return { default: module.ArticleDetailPage };
 });
 
 function RouteLoader({ theme }: { theme: 'dark' | 'light' }) {
@@ -118,14 +106,8 @@ function AppRoutes() {
           path="/login"
           element={<LoginPage onLoginSuccess={handleLoginSuccess} />}
         />
-        <Route
-          path="/research-analysis"
-          element={<ResearchAnalysisPage user={user} signOut={handleSignOut} />}
-        />
-        <Route
-          path="/research-analysis/:slug"
-          element={<ArticleDetailPage user={user} signOut={handleSignOut} />}
-        />
+        {/* The article pages are gone; old links land on the home page. */}
+        <Route path="/research-analysis/*" element={<Navigate to="/" replace />} />
       </Routes>
     </Suspense>
   );

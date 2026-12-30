@@ -71,26 +71,19 @@ Lulu-web-app/
 ├── src/                       # Source code
 │   ├── components/            # React components
 │   │   ├── AppsSection.tsx    # Applications section
-│   │   ├── ArticleDetailPage.tsx # Research article detail page (route: /research-analysis/:slug)
 │   │   ├── Footer.tsx         # Site footer
 │   │   ├── Header.tsx         # Site header
 │   │   ├── Hero.tsx           # Hero section
 │   │   ├── HomePage.tsx       # Main homepage component (route: /)
 │   │   ├── LoginPage.tsx      # User login page (route: /login)
-│   │   ├── MarkdownRenderer.tsx # Markdown content renderer
 │   │   ├── Newsletter.tsx     # Newsletter subscription
 │   │   ├── PodcastSection.tsx # Podcast section
-│   │   ├── ResearchAnalysisPage.tsx # Research analysis listing page (route: /research-analysis)
 │   │   ├── ResearchSection.tsx# Research content section
 │   │   ├── TestPage.tsx       # Test page component
 │   │   └── YouTubeSection.tsx # YouTube content section
 │   ├── hooks/                 # Custom React hooks
-│   │   └── useResearchArticles.ts # Hook for research articles data
 │   ├── services/              # API and service modules
-│   │   ├── api.ts             # General API service
-│   │   ├── articleService.ts  # Research article service
-│   │   ├── contentService.ts  # Content fetching service
-│   │   └── dynamoDbClient.ts  # DynamoDB client
+│   │   └── api.ts             # General API service
 │   ├── types/                 # TypeScript type definitions
 │   │   └── index.ts           # Common type definitions
 │   ├── utils/                 # Utility functions
@@ -122,5 +115,3 @@ Lulu-web-app/
 
 - `/` - Homepage with hero section, research overview, and other content sections
 - `/login` - User authentication page  
-- `/research-analysis` - Research articles listing page (requires authentication)
-- `/research-analysis/:slug` - Individual research article detail page (uses ArticleDetailPage component)
